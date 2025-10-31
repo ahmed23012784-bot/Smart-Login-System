@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-xxxxx" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Amatic+SC:wght@400;700&family=Bitcount+Grid+Single:wght@100..900&family=Dancing+Script:wght@400..700&family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,100..900&family=Playwrite+DE+SAS&display=swap" rel="stylesheet">
+     <!-- end -->
+    <title>Login</title>
+       <link rel="icon" href="./image/lock.png" type="image/png" >
+
+</head>
+<body class="my-color">
+
+<main>
+
+  <section id="showlogin" class="w-100">
+<div class="container my-color w-50 h-auto pb-4 my-5 my-box">
+  <h1 class="text-center pt-5">Smart Login System</h1>
+<div class="m-4 d-grid">
+<input id="IdEm" class="form-control my-2 rounded-1" type="email" placeholder="Enter your Email" aria-label="default input example"> 
+<div class="password-container" style="position: relative;">
+<input id="IdPass"  class="form-control my-2 rounded-1" type="password" placeholder="Enter your password" aria-label="default input example">
+<span id="toggleLoginPassword" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer;">
+   👁️
+  </span>
+</div>
+<button id="loginbut" class="btn my-4 rounded-1" type="button">Login</button>
+<p class="text-center" style="color: #e0e0e0;">
+  <span style="color: #ff6b6b; font-weight: bold;">Don’t</span>
+  have an
+  <span style="color: #17a2b8; font-weight: bold;">account?</span>
+  <a id="signup" class="text-white text-decoration-none" href="/signup">Sign Up</a>
+</p>
+</div>
+</div>
+ </section>
+    
+
+   <!--sign up page  -->
+   <section id="showsignup" class="w-100 d-none"> 
+<div class="container my-color w-50 h-auto pb-4 my-5 my-box ">
+<h1 class="text-center pt-5">Smart Login System</h1>
+<div class="m-4 d-grid">
+<input id="IdName" oninput="InputsValid(InputRegex.InputNameRegex,this)" class="form-control my-2 rounded-1" type="text" placeholder="Enter your Name" aria-label="default input example">
+<p class="text-danger small d-none">
+Start with a capital letter, 3+ chars, letters/numbers/spaces allowed. Example: <span class="text-success">Ahmed</span>
+</p>
+<input id="IdEmail"    oninput="InputsValid(InputRegex.InputEmailRegex,this)" class="form-control my-2 rounded-1" type="email" placeholder="Enter your Email" aria-label="default input example"> 
+<p class="text-danger small d-none">
+Enter a valid email (with @ and .). Example: <span class="text-success">user@gmail.com</span>
+</p>
+<div class="password-container" style="position: relative;">
+<input id="IdPassword"    oninput="InputsValid(InputRegex.InputPasswordRegex,this)"  class="form-control my-2 rounded-1" type="password" placeholder="Enter your password" aria-label="default input example">
+  <span id="togglePassword" style="position: absolute; right: 30px; top: 50%; transform: translateY(-50%); cursor: pointer;">
+   👁️
+  </span>
+</div>
+<p class="text-danger small d-none">
+Min 8 chars, include uppercase, lowercase, number & special char (!@#$…). Example: <span class="text-success">Test@123</span>
+</p>
+
+  <button id="buta" class="btn my-4 rounded-1" type="button">Sign Up</button>
+<p class="text-center" style="color: #e0e0e0;">
+  <span style="color: #ff6b6b; font-weight: bold;">Don’t</span>
+  have an
+  <span style="color: #17a2b8; font-weight: bold;">account?</span>
+  <a id="Signin" class="text-white text-decoration-none" href="/signup">Signin</a>
+</p>
+</div>
+</div>
+ </section>
+
+
+ 
+ <!-- log out page  -->
+   <section id="logoutpage" class="d-none"> 
+  <div class="d-flex justify-content-around align-items-center my-color py-2">
+ <h1>SMART LOGIN</h1>
+<button id="butlogout" type="button" class="btn btn-primary text-white">Logout</button>
+  </div>
+
+ <div class="w-100 vh-100  my-color  d-flex flex-column justify-content-center align-items-center my-box"> 
+<div class=" w-50  text-center">
+  <h1 id="welcomeMsg" class="my-box"></h1>
+
+</div>
+ </div> 
+
+   </section>
+  
+
+</main>
+
+<script src="./js/bootstrap.bundle.min.js"></script>  
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./js/main.js"></script>  
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* start code css */
+.my-color
+{
+  background-color: #1E2C33;
+}
+.my-box
+{
+ box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+h1
+{
+
+  background-image: linear-gradient(to right,#17a2b8 30%,rgba(0, 110, 255, 0.905) 70% );
+  background-size:  130% auto;
+  background-clip:text;
+  color: transparent;
+  font-family: "Dancing Script", cursive;
+  font-size:2.9rem;
+  font-weight: 900;
+ font-style: normal;
+
+}
+h1:hover
+{
+ color:#17a2b8;
+}
+
+
+.container input.form-control {
+  background-color: transparent;
+  color: #17a2b8;
+}
+
+.form-control:focus {
+  background-color: transparent;
+  box-shadow: none; 
+}
+.form-control::placeholder {
+  color: #fff;
+}
+
+ button
+{
+  color: #17a2b8 !important;
+  border: #17a2b8 solid 1px !important;
+} 
+button:hover
+{
+background-color: #17a2b8 !important;
+color: #fff !important;
+}
+a:hover
+{
+ text-decoration:underline !important;
+ color:#17a2b8!important;
+}
+
+
+
+
+
+
+
